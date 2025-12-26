@@ -1,0 +1,7 @@
+{
+  "name": "AfroHeat Fitness",
+  "description": "A high-performance gym website featuring class schedules, membership plans, a BMI calculator, and an AI-powered personal trainer assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
